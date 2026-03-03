@@ -1,0 +1,5 @@
+{
+  "name": "VeraFit AI - Virtual Try-On",
+  "description": "Production-ready AI virtual try-on system leveraging Gemini for realistic garment synthesis. Features a simulated enterprise architecture visualization.",
+  "requestFramePermissions": []
+}
