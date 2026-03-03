@@ -10,12 +10,11 @@ export const generateTryOnImage = async (
   personBase64: string,
   garmentBase64: string
 ): Promise<string> => {
-  const apiKey = process.env.API_KEY;
-  if (!apiKey) {
-    throw new Error("API Key not found in environment variables.");
-  }
+  const ai = new GoogleGenAI({ 
+  apiKey: import.meta.env.VITE_GEMINI_API_KEY 
+});
 
-  const ai = new GoogleGenAI({ apiKey });
+  
 
   // Clean base64 strings if they contain data URI prefixes
   const cleanPerson = personBase64.replace(/^data:image\/(png|jpeg|webp);base64,/, "");
